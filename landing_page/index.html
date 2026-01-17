@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="منصة NutriSystem - المحرك السيادي لرقمنة البروتوكولات الطبية المعقدة.">
+    <title>النظام الطبي السيادي | مستقبل الطب الدقيق</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@400;500;800&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧬</text></svg>">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+
+    <!-- مؤشر الماوس -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- شاشة التحميل -->
+    <div id="preloader">
+        <div class="loader-content">
+            <h2 class="loader-text">تهيئة البنية التحتية السيادية...</h2>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sovereign Header -->
+    <nav class="sovereign-nav glass-nav">
+        <div class="nav-container">
+            <!-- Brand -->
+            <div class="logo">
+                <div class="logo-core">
+                    <i class="fa-solid fa-dna"></i>
+                </div>
+                <span class="logo-text">NutriSystem</span>
+            </div>
+
+            <!-- Strategic Mega Menu -->
+            <ul class="nav-links">
+                <li class="has-mega">
+                    <a href="#matrix">المنظومة الشاملة <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-grid">
+                            <div class="mega-col">
+                                <h5>النواة السريرية</h5>
+                                <a href="#"><i class="fa-solid fa-virus"></i> الأمراض السارية</a>
+                                <a href="#"><i class="fa-solid fa-flask"></i> الربط المخبري</a>
+                                <a href="#"><i class="fa-solid fa-dna"></i> الجينوم الغذائي</a>
+                            </div>
+                            <div class="mega-col">
+                                <h5>الحصن الدوائي</h5>
+                                <a href="#"><i class="fa-solid fa-pills"></i> التفاعلات الدوائية</a>
+                                <a href="#"><i class="fa-solid fa-shield-virus"></i> الأمان السريري</a>
+                                <a href="#"><i class="fa-solid fa-microscope"></i> بروتوكولات البحث</a>
+                            </div>
+                            <div class="mega-col">
+                                <h5>محرك الإنتاج</h5>
+                                <a href="#"><i class="fa-solid fa-utensils"></i> هندسة الوجبات</a>
+                                <a href="#"><i class="fa-solid fa-cart-shopping"></i> سلاسل الإمداد</a>
+                                <a href="#"><i class="fa-solid fa-robot"></i> الأتمتة اللوجستية</a>
+                            </div>
+                            <div class="mega-col">
+                                <h5>منظومة الأعمال</h5>
+                                <a href="#"><i class="fa-solid fa-chart-line"></i> لوحة تحكم المستشفيات</a>
+                                <a href="#"><i class="fa-solid fa-credit-card"></i> PayCloud & Stripe</a>
+                                <a href="#"><i class="fa-solid fa-users-gear"></i> إدارة الممارسين</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="has-mega">
+                    <a href="#ccie-engine">التكنولوجيا العميقة <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="mega-menu mini">
+                        <div class="mega-grid">
+                            <div class="mega-col">
+                                <a href="#ccie-engine"><strong>محرك القيود CCIE v2.0</strong></a>
+                                <a href="#ip-vault"><strong>براءات الاختراع المحمية</strong></a>
+                                <a href="#gits-infrastructure"><strong>البنية التحتية العالمية GITS</strong></a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="has-mega">
+                    <a href="#scientific-authority">السلطة العلمية <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="mega-menu mini">
+                        <div class="mega-grid">
+                            <div class="mega-col">
+                                <a href="#hcg-governance">مجلس الحوكمة الطبي</a>
+                                <a href="#scientific-authority">المراجع الدولية (ESPEN/AHA)</a>
+                                <a href="#security">بروتوكولات الأمان السريري</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="has-mega">
+                    <a href="#sos-operations">الحلول المؤسسية <i class="fa-solid fa-chevron-down"></i></a>
+                    <div class="mega-menu mini">
+                        <div class="mega-grid">
+                            <div class="mega-col">
+                                <a href="#">خدمات المستشفيات الجامعية</a>
+                                <a href="#">SaaS للعيادات المستقلة</a>
+                                <a href="#">بوابة الشركاء الاستراتيجيين</a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+                <div class="lang-switcher">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>AR</span>
+                </div>
+                <a href="#" class="portal-link">Portal Login</a>
+                <button class="gold-cta-nav btn-shine" id="demoTriggerBtn">Request Enterprise Access</button>
+            </div>
+        </div>
+        <!-- Reading Progress Bar -->
+        <div class="reading-progress"></div>
+    </nav>
+
+    <main>
+        <!-- 1. منطقة الصدارة (Hero) - السيادة التقنية -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-shapes">
+                <!-- أشكال هندسية توحي بالشبكة العصبية -->
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="grid-overlay"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <span class="pulse-dot"></span> الجيل القادم من الأنظمة الخبيرة
+                </div>
+                <h1 class="hero-title">
+                    المحرك السيادي لرقمنة<br>
+                    <span class="gradient-text">البروتوكولات الطبية المعقدة</span>
+                </h1>
+                <p class="hero-subtitle">
+                    تجاوزنا الذكاء الاصطناعي التقليدي لنبني أول <strong>نظام خبير حتمي</strong> (Expert System)، يدمج
+                    البيانات المخبرية، الصيدلانية، والتغذوية في وعاء برمجي واحد عالي الأداء.
+                </p>
+
+                <div class="hero-metrics">
+                    <div class="metric">
+                        <span class="metric-val">+50K</span>
+                        <span class="metric-lbl">قاعدة منطقية</span>
+                    </div>
+                    <div class="metric separator"></div>
+                    <div class="metric">
+                        <span class="metric-val">&lt;500ms</span>
+                        <span class="metric-lbl">زمن المعالجة</span>
+                    </div>
+                    <div class="metric separator"></div>
+                    <div class="metric">
+                        <span class="metric-val">0%</span>
+                        <span class="metric-lbl">هامش خطأ</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <button class="cta-btn-primary hover-lift">استكشف النظام البيئي <i
+                            class="fa-solid fa-arrow-down"></i></button>
+                    <button class="cta-btn-secondary hover-lift">الورقة التقنية (White Paper)</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. مصفوفة القطاعات الـ 15 (The 15-Module Mega-Grid) -->
+        <section id="matrix" class="matrix-section">
+            <div class="section-header">
+                <h2>الشمولية الأفقية: كون متكامل</h2>
+                <p>15 قطاعاً حيوياً تعمل بتناغم تام داخل "النواة السريرية".</p>
+            </div>
+
+            <!-- العنقود الأول: النواة السريرية -->
+            <div class="cluster-container">
+                <div class="cluster-title"><span>01</span> النواة السريرية (Clinical Intelligence)</div>
+                <div class="cards-grid">
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-procedures"></i></div>
+                        <h3>المرضى (Patients)</h3>
+                        <p class="card-desc">التوأم الرقمي للمريض: إدارة التاريخ الجراحي، الأنثروبومترية، وحالة السوائل
+                            بدقة.</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-virus"></i></div>
+                        <h3>الأمراض (Diseases)</h3>
+                        <p class="card-desc"><strong class="highlight-num">+10,000</strong> مرض وحالة سريرية معرفة. شجرة
+                            معرفية منقحة ومترجمة تربط الأعراض بالأهداف العلاجية آلياً.</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-vial"></i></div>
+                        <h3>المختبرات (Tests)</h3>
+                        <p class="card-desc"><strong class="highlight-num">+3,000</strong> تحليل مخبري معرف بمعايير
+                            LOINC العالمية، مع تتبع السلاسل الزمنية للنتائج بدقة.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- العنقود الثاني: الحصن الدوائي -->
+            <div class="cluster-container">
+                <div class="cluster-title"><span>02</span> الحصن الدوائي (Pharmaceutical Fortress)</div>
+                <div class="cards-grid">
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-pills"></i></div>
+                        <h3>الأدوية (Medicines)</h3>
+                        <p class="card-desc">قاعدة بيانات عملاقة: <strong class="highlight-num">+1,700</strong> مادة
+                            فعالة و <strong class="highlight-num">+10,000</strong> دواء تجاري، مع وعي كامل بالترابط
+                            الكيميائي.</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                        <h3>التداخلات (Interactions)</h3>
+                        <p class="card-desc">محرك كشف التصادم (دواء-دواء) و(دواء-غذاء) اللحظي لمنع الأخطاء القاتلة.</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-syringe"></i></div>
+                        <h3>السكري (Diabetes)</h3>
+                        <p class="card-desc">وحدة تخصصية لحساب جرعات الأنسولين، البولوس، ومعاملات التصحيح الآلية.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- العنقود الثالث: محرك الإنتاج -->
+            <div class="cluster-container">
+                <div class="cluster-title"><span>03</span> محرك الإنتاج المنطقي (The Reasoning Hub)</div>
+                <div class="cards-grid">
+                    <div class="glass-card featured-card">
+                        <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>القيود (Constraints)</h3>
+                        <p class="card-desc"><strong>(العقل المدبر)</strong> إدارة شلال القرارات، التحكيم بين القواعد
+                            المتعارضة، وشبكات الأمان.</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-apple-whole"></i></div>
+                        <h3>التغذية (Nutrition)</h3>
+                        <p class="card-desc">تكامل مع USDA (<strong class="highlight-num">+10,000</strong> صنف) و
+                            <strong class="highlight-num">+1,000</strong> وجبة عربية ومحلية مطورة ومحسوبة بدقة متناهية.
+                        </p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>البنية التحتية (Infra)</h3>
+                        <p class="card-desc">النظام الموحد لتحويل وحدات القياس، والهوية الجغرافية والزمنية.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- العنقود الرابع والخامس مدمجان -->
+            <div class="cluster-container">
+                <div class="cluster-title"><span>04</span> المؤسسة والرقابة (Enterprise & Governance)</div>
+                <div class="cards-grid four-cols">
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-hospital"></i></div>
+                        <h3>العيادات (Clinics)</h3>
+                        <p class="card-desc">إدارة تعدد المنشآت والمخازن الطبية.</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <h3>الفوترة (Billing)</h3>
+                        <p class="card-desc">محرك مالي متوافق مع التأمين.</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                        <h3>الأخصائيون (Staff)</h3>
+                        <p class="card-desc">نظام الرتب ونقاط الخبرة (XP).</p>
+                    </div>
+                    <div class="glass-card">
+                        <div class="card-icon"><i class="fa-solid fa-fingerprint"></i></div>
+                        <h3>الرقابة (Audit)</h3>
+                        <p class="card-desc">تتبع جنائي لكل نقرة (Forensic Logging).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- القدرات التفصيلية للنظام (System Capabilities Series) -->
+        <!-- ============================================================ -->
+
+        <!-- 1. إدارة العيادات والمخزون (Operations) -->
+        <section id="cap-clinics" class="cap-section">
+            <div class="cap-container">
+                <div class="cap-content">
+                    <div class="cap-badge">SaaS 2.0</div>
+                    <h2>إدارة المنشآت والعمليات اللوجستية</h2>
+                    <p class="cap-lead">نظام تشغيل متكامل يحول العيادة من مجرد مكان للكشف إلى مؤسسة تدار بدقة الساعة
+                        السويسرية.</p>
+
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-network-wired"></i>
+                            <h4>تعددية الفروع (Multi-Tenant)</h4>
+                            <p>أدر 100 فرع من شاشة واحدة. تنقل بين بيانات الرياض وجدة ودبي بضغطة زر، مع فصل كامل
+                                للبيانات المالية والمخزونية لكل فرع.</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-boxes-stacked"></i>
+                            <h4>المخزون والصيدلية الذكية</h4>
+                            <p>تتبع المسار الدوائي (Batch Tracking)، التنبيه التلقائي قبل انتهاء الصلاحية، وربط المخزون
+                                بالوصفات الطبية مباشرة لخصم الكميات فورياً.</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <h4>جدولة الموارد والورديات</h4>
+                            <p>نظام ذكي لإدارة غرف الفحص، أجهزة القياس، وورديات الأطباء والممرضين لضمان عدم وجود تضارب
+                                (Conflict Detection) في المواعيد.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cap-visual">
+                    <div class="ui-window mockup-clinics">
+                        <div class="ui-bar"><span>ClinicMaster_v4.exe</span>
+                            <div class="ui-dots"></div>
+                        </div>
+                        <div class="ui-content-grid">
+                            <div class="grid-panel sidebar"></div>
+                            <div class="grid-panel main-view">
+                                <div class="sched-row"></div>
+                                <div class="sched-row"></div>
+                                <div class="sched-row"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. السجلات القانونية والامتثال (Legal) -->
+        <section id="cap-legal" class="cap-section alt-bg">
+            <div class="cap-container reversed">
+                <div class="cap-content">
+                    <div class="cap-badge warn-badge">Top Priority</div>
+                    <h2>السجلات القانونية والرقابة (Forensic Auditing)</h2>
+                    <p class="cap-lead">الحماية ليست ميزة إضافية، بل هي الأساس. نحن نوفر "الصندوق الأسود" الذي يحمي
+                        مؤسستك قانونياً.</p>
+
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-fingerprint"></i>
+                            <h4>سجل التدقيق الذهبي (Golden Audit Trail)</h4>
+                            <p>كل حركة (Create, Read, Update, Delete) يتم توثيقها في سجل غير قابل للتعديل (Immutable
+                                Log)، يوضح "من" فعل "ماذا" و "متى" و "لماذا".</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-file-signature"></i>
+                            <h4>إدارة الموافقات (Consent Management)</h4>
+                            <p>أرشفة رقمية لنماذج الموافقة المستنيرة (Informed Consent) وتوقيعات المرضى، مرتبطة تلقائياً
+                                بالإجراءات الطبية المعنية.</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h4>سيادة البيانات (Data Sovereignty)</h4>
+                            <p>خزائن بيانات منفصلة تماماً، متوافقة مع معايير الأمن السيبراني الوطنية (NCA) و HIPAA
+                                العالمية.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cap-visual">
+                    <div class="ui-shield">
+                        <i class="fa-solid fa-lock"></i>
+                        <div class="shield-log">
+                            <span>[10:42:01] User:Admin ACCESSED Patient#992</span>
+                            <span>[10:42:05] User:Admin UPDATED Plan_v2</span>
+                            <span class="secure-tag">VERIFIED SHA-256</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. المحرك المالي (Financial) -->
+        <section id="cap-financial" class="cap-section">
+            <div class="cap-container">
+                <div class="cap-content">
+                    <div class="cap-badge money-badge">Revenue Engine</div>
+                    <h2>الفواتير، التأمين، ودورة الإيرادات (RCM)</h2>
+                    <p class="cap-lead">نظام مالي يتحدث لغة الأطباء والمحاسبين معاً. ضبط كامل للدورة المالية من الحجز
+                        وحتى إيداع الأموال.</p>
+
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-money-bill-transfer"></i>
+                            <h4>توزيع العمولات المعقدة</h4>
+                            <p>محرك آلي يحسب نسب الأطباء، المراكز، والإحالات (Referrals) بناءً على قواعد دقيقة (مثلاً:
+                                نسبة مختلفة للكشف عن الإجراء).</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-file-invoice"></i>
+                            <h4>الفوترة والضرائب</h4>
+                            <p>إصدار فواتير ضريبية فورية (QR Code) متوافقة مع متطلبات هيئة الزكاة والضريبة، مع دعم تعدد
+                                العملات وسندات القبض.</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-briefcase-medical"></i>
+                            <h4>إدارة مطالبات التأمين</h4>
+                            <p>بنية جاهزة لتوليد مطالبات التأمين وفق معايير (UCAF/DCAF)، وتتبع حالات الرفض والموافقات.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cap-visual">
+                    <div class="ui-card-stack">
+                        <div class="fin-card c1">
+                            <h5>Total Revenue</h5>
+                            <h3>$842,000</h3>
+                        </div>
+                        <div class="fin-card c2">
+                            <h5>Active Claims</h5>
+                            <h3>142</h3>
+                        </div>
+                        <div class="fin-card c3">
+                            <h5>Pending Commission</h5>
+                            <h3>$12,450</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. المجتمع والتواصل (Social) -->
+        <section id="cap-social" class="cap-section alt-bg">
+            <div class="cap-container reversed">
+                <div class="cap-content">
+                    <div class="cap-badge social-badge">Engagement</div>
+                    <h2>المجتمع العلاجي والتواصل الآمن</h2>
+                    <p class="cap-lead">كسر حاجز العزلة للمريض. منصة تواصل آمنة تبني الثقة وتزيد من معدلات الالتزام
+                        بالخطة العلاجية.</p>
+
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-comments"></i>
+                            <h4>قنوات تواصل مشفرة</h4>
+                            <p>شات طبي مباشر (E2EE) بين المريض والفريق المعالج، يدعم إرسال صور الوجبات، التحاليل،
+                                والمتابعة اليومية.</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-users-rectangle"></i>
+                            <h4>منتديات الدعم (Support Hubs)</h4>
+                            <p>مساحات مجتمعية خاضعة للإشراف الطبي، حيث يمكن لمرضى الحالات المتشابهة (مثل السكري) تبادل
+                                الخبرات والتشجيع.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cap-visual">
+                    <div class="ui-chat-bubbles">
+                        <div class="chat-b a">كيف حال جدولك الغذائي اليوم؟</div>
+                        <div class="chat-b b">شعرت بتحسن كبير بعد تعديل الجرعة! شكراً دكتور ❤️</div>
+                        <div class="chat-b a">ممتاز، سنراجع النتائج غداً.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. إدارة الطاقم (Staff & Gamification) -->
+        <section id="cap-staff" class="cap-section">
+            <div class="cap-container">
+                <div class="cap-content">
+                    <div class="cap-badge xp-badge">Staff Gamification</div>
+                    <h2>الموارد البشرية والتلعيب (Gamification)</h2>
+                    <p class="cap-lead">تحويل بيئة العمل إلى ساحة إنجاز. نظام تحفيز الموظفين وبناء المسار المهني.</p>
+
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <i class="fa-solid fa-medal"></i>
+                            <h4>نظام الرتب ونقاط الخبرة (XP)</h4>
+                            <p>كل إجراء دقيق يقوم به الأخصائي يمنحه نقاط خبرة (XP) ترفع من رتبته المهنية (من مبتدئ إلى
+                                استشاري) داخل النظام.</p>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-id-card-clip"></i>
+                            <h4>التحقق من التراخيص</h4>
+                            <p>تنبيهات آلية لانتهاء التراخيص المهنية، وإدارة ملفات الموظفين وعقودهم.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="cap-visual">
+                    <div class="ui-xp-card">
+                        <div class="xp-avatar"></div>
+                        <div class="xp-info">
+                            <h4>Dr. Sarah Ahmed</h4>
+                            <span>Senior Nutritionist (Lvl 42)</span>
+                        </div>
+                        <div class="xp-bar-track">
+                            <div class="xp-bar-fill"></div>
+                        </div>
+                        <div class="badges-row">
+                            <span class="b-icon"><i class="fa-solid fa-star"></i></span>
+                            <span class="b-icon"><i class="fa-solid fa-trophy"></i></span>
+                            <span class="b-icon"><i class="fa-solid fa-certificate"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- الكنز الرقمي: مستودع البيانات (The Data Treasure) -->
+        <!-- ============================================================ -->
+        <section id="data-treasure" class="vault-section">
+            <div class="vault-overlay"></div>
+            <div class="vault-content">
+                <div class="vault-header">
+                    <div class="vault-icon"><i class="fa-solid fa-database"></i></div>
+                    <h2>الكنز الطبي السيادي</h2>
+                    <p class="vault-lead">
+                        أصول رقمية تقدر بالملايين. لأول مرة، نجمع العوالم الطبية المتناثرة في قاعدة بيانات واحدة،
+                        مهيكلة، ومحفوظة بعناية فائقة.
+                        نحن لا نملك مجرد "بيانات"، نحن نملك "المعرفة".
+                    </p>
+                </div>
+
+                <div class="treasure-grid">
+                    <!-- Row 1: The Core Entities -->
+                    <div class="treasure-card">
+                        <div class="t-icon"><i class="fa-solid fa-virus"></i></div>
+                        <div class="t-stat long">+10,000</div>
+                        <div class="t-label">مرض وتشخيص سريري</div>
+                        <p class="t-desc">
+                            أرشيف كامل (ICD-11) يشمل:
+                            <br>• الأعراض والمضاعفات.
+                            <br>• بروتوكولات العلاج القياسية.
+                            <br>• المآلات والموانع الطبية.
+                        </p>
+                    </div>
+                    <div class="treasure-card">
+                        <div class="t-icon"><i class="fa-solid fa-pills"></i></div>
+                        <div class="t-stat long">+12,000</div>
+                        <div class="t-label">دواء ومادة فعالة</div>
+                        <p class="t-desc">
+                            موسوعة صيدلانية (SFDA/FDA):
+                            <br>• الأسماء التجارية والعلمية.
+                            <br>• التركيب الكيميائي والبدائل.
+                            <br>• الجرعات الدقيقة لكل فئة.
+                        </p>
+                    </div>
+                    <div class="treasure-card">
+                        <div class="t-icon"><i class="fa-solid fa-carrot"></i></div>
+                        <div class="t-stat long">+15,000</div>
+                        <div class="t-label">صنف غذائي ووجبة</div>
+                        <p class="t-desc">
+                            ليست مجرد سعرات، بل تفكيك جزيئي:
+                            <br>• قاعدة (USDA) العالمية كاملة.
+                            <br>• +1,000 وجبة عربية ومحلية.
+                            <br>• مؤشرات جلايسيمية وأحمال كلوية.
+                        </p>
+                    </div>
+
+                    <!-- Row 2: The Deep Logic & Micro-Details -->
+                    <div class="treasure-card">
+                        <div class="t-icon"><i class="fa-solid fa-gavel"></i></div>
+                        <div class="t-stat long">+50,000</div>
+                        <div class="t-label">قانون وبروتوكول طبي</div>
+                        <p class="t-desc">
+                            محرك التشريع الرقمي:
+                            <br>• قوانين تضارب الأمراض (Comorbidities).
+                            <br>• قيود السلامة الكلوية والكبدية.
+                            <br>• بروتوكولات الطوارئ والعناية المركزة.
+                        </p>
+                    </div>
+                    <div class="treasure-card">
+                        <div class="t-icon"><i class="fa-solid fa-atom"></i></div>
+                        <div class="t-stat long">579</div>
+                        <div class="t-label">مغذي دقيق ومادة فعالة</div>
+                        <p class="t-desc">
+                            تحليل يتجاوز الكربوهيدرات والبروتين:
+                            <br>• الفيتامينات والمعادن النادرة.
+                            <br>• الأحماض الأمينية والدهنية.
+                            <br>• المركبات الحيوية (Polyphenols).
+                        </p>
+                    </div>
+                    <div class="treasure-card">
+                        <div class="t-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        <div class="t-stat long">+100K</div>
+                        <div class="t-label">قواعد اشتباك (Interactions)</div>
+                        <p class="t-desc">
+                            مصفوفة الأمان العظمى:
+                            <br>• تداخلات (دواء - دواء).
+                            <br>• تداخلات (دواء - غذاء).
+                            <br>• تداخلات (مرض - مغذي/عشب).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="vault-statement">
+                    <h3>"لا يوجد نظام آخر في العالم يجمع كل هذه الأصول في محرك واحد."</h3>
+                    <div class="verified-seal">
+                        <i class="fa-solid fa-certificate"></i>
+                        <span>أصل موثق (Verified)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- خزانة الملكية الفكرية: براءات الاختراع (The IP Vault) -->
+        <!-- ============================================================ -->
+        <section id="ip-vault" class="ip-section">
+            <div class="ip-overlay"></div>
+
+            <!-- Gateway / Header -->
+            <div class="ip-gateway">
+                <div class="shield-container">
+                    <i class="fa-solid fa-shield-halved ip-shield-icon"></i>
+                    <div class="shield-glow"></div>
+                </div>
+                <h2 class="ip-title">محفظة الملكية الفكرية (IP Portfolio)</h2>
+                <p class="ip-lead">
+                    نحن لا نتبع المعايير.. نحن نبتكرها. محفظة تضم <strong>8 ابتكارات ثورية</strong> تمثل العمود الفقري
+                    لمستقبل الطب الدقيق.
+                    <br><span class="highlight-gold">أصول محمية. محرك سيادي. قيمة استراتيجية.</span>
+                </p>
+            </div>
+
+            <!-- The Innovation Wall -->
+            <div class="innovation-grid">
+
+                <!-- Patent 1: Master Arbitrator -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #01</div>
+                        <div class="ip-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                    </div>
+                    <h3>المحكم السريري (Master Arbitrator)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> تضارب التوصيات السريرية في حالات تعدد الأمراض
+                            (Multi-morbidity).</div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> "خوارزمية النية الاستراتيجية". محرك يفرض سيادة القواعد بناءً على
+                            خطورة الحالة (حرج، مزمن، وقائي) لإنتاج قرار موحد آمن.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>الأثر:</span> حل النزاعات بنسبة 100%
+                    </div>
+                </div>
+
+                <!-- Patent 2: Biological Hydration -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #02</div>
+                        <div class="ip-icon"><i class="fa-solid fa-droplet"></i></div>
+                    </div>
+                    <h3>محرك تطبيع الكتلة (Bio-Hydration)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> أخطاء الوزن التقليدية في حالات الوذمة (Edema)
+                            والبتر.</div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> هندسة عكسية للوزن وتصفية حسابية للسوائل المحتبسة لإنتاج "الوزن
+                            الطبي الصافي" بدقة متناهية.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>الأثر:</span> انعدام أخطاء الجرعات (Zero Errors)
+                    </div>
+                </div>
+
+                <!-- Patent 3: Damped Accumulation -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #03</div>
+                        <div class="ip-icon"><i class="fa-solid fa-wave-square"></i></div>
+                    </div>
+                    <h3>نموذج التراكم المخمد (Damped Accumulation)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> التضخم الخطي الخطر للسعرات عند دمج عوامل إجهاد
+                            متعددة.</div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> تطبيق معادلات فيزيائية لتخميد الموجات، حيث تمنح السيادة للعامل
+                            الأقوى وتخضع البقية لتناقص لوغاريتمي آمن.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>الأهمية:</span> منع التغذية المفرطة القاتلة
+                    </div>
+                </div>
+
+                <!-- Patent 4: Elastic Exchange -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #04</div>
+                        <div class="ip-icon"><i class="fa-solid fa-arrows-left-right-to-line"></i></div>
+                    </div>
+                    <h3>موازن المرونة (Elastic Exchange)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> فقدان الدقة عند تحويل الجرامات الدقيقة إلى حصص
+                            طعام (Rounding).</div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> مصفوفة تصنف الأغذية لـ "صلبة" و"مرنة"، وترحل آلياً أي كسور عشرية
+                            للمجموعات المرنة فقط لضمان دقة 99.9%.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>الدقة:</span> 99.9% تطابق مع الخطة الطبية
+                    </div>
+                </div>
+
+                <!-- Patent 5: Clinical State Machine -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #05</div>
+                        <div class="ip-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                    </div>
+                    <h3>آلة الحالة (State Machine)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> الجمود في البروتوكولات المتسلسلة (مثل إعادة
+                            التغذية).</div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> ذاكرة سياقية تدرك "تاريخ القصة"، وتنقل المريض آلياً بين مراحل
+                            الخطر والاستقرار بناءً على النتائج الحية.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>الذكاء:</span> تقدم تلقائي للمراحل العلاجية
+                    </div>
+                </div>
+
+                <!-- Patent 6: Bitwise Masking -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #06</div>
+                        <div class="ip-icon"><i class="fa-solid fa-microchip"></i></div>
+                    </div>
+                    <h3>المسح الثنائي (Bitwise Masking)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> بطء البحث في ملايين الأطعمة مع فلترة الحساسيات
+                            المعقدة.</div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> تحويل الأطعمة لشيفرات (Binary) وتنفيذ الفلترة على مستوى المعالج
+                            (CPU) في جزء من المليون من الثانية.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>السرعة:</span> فلترة لحظية (Real-Time)
+                    </div>
+                </div>
+
+                <!-- Patent 7: Predictive Proximity -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #07</div>
+                        <div class="ip-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    </div>
+                    <h3>الاستنتاج بالتقارب (Predictive Proximity)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> توقف الأنظمة عند غياب مرجع دقيق لحالة نادرة.
+                        </div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> خوارزمية تبحث عن "أقرب نقطة أمان" مرجعية معتمدة فسيولوجياً لسد
+                            الفجوة وضمان استمرارية التشغيل.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>الموثوقية:</span> 100% استمرارية تشغيل
+                    </div>
+                </div>
+
+                <!-- Patent 8: Context Injection -->
+                <div class="ip-card">
+                    <div class="ip-header">
+                        <div class="ip-id">براءة اختراع #08</div>
+                        <div class="ip-icon"><i class="fa-solid fa-syringe"></i></div>
+                    </div>
+                    <h3>الحقن السياقي (Context Injection)</h3>
+                    <div class="ip-body">
+                        <div class="ip-problem"><strong>المشكلة:</strong> جمود الخطط أمام تغيرات اليوم المفاجئة (سفر،
+                            مرض، تمرين).</div>
+                        <div class="ip-solution">
+                            <strong>الابتكار:</strong> نظام يسمح بحقن "ظرف طارئ" يغير فوراً المعادلات والقيود ليوم واحد
+                            فقط دون المساس بالخطة الأصلية.
+                        </div>
+                    </div>
+                    <div class="ip-impact">
+                        <span>الديناميكية:</span> تخطيط حياة متكيف
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Conclusion: IP World Map -->
+            <div class="ip-footer">
+                <p>تقييم الأصول والهيمنة العالمية (Global Dominance)</p>
+                <div class="ip-agencies">
+                    <span>USPTO</span> • <span>WIPO</span> • <span>EPO</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- الموثوقية العلمية: جدار الثقة (Scientific Authority Hub) -->
+        <!-- ============================================================ -->
+        <section id="scientific-authority" class="science-section">
+            <div class="science-grid-bg"></div>
+
+            <!-- 1. Manifesto Entrance -->
+            <div class="science-header">
+                <div class="certified-seal-wrapper">
+                    <div class="certified-seal">
+                        <i class="fa-solid fa-file-medical"></i>
+                    </div>
+                    <div class="seal-ripple"></div>
+                </div>
+                <h2>الموثوقية العلمية والامتثال السريري</h2>
+                <p class="science-lead">
+                    خلف كل رقم.. مرجع عالمي. منظومة برمجية لا تعرف التخمين، مبنية بالكامل على بروتوكولات التغذية
+                    السريرية المعتمدة دولياً.
+                </p>
+            </div>
+
+            <!-- 2. Global Knowledge Base (The Logos) -->
+            <div class="org-container">
+                <div class="org-card">
+                    <div class="org-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h3>WHO</h3>
+                    <p>معايير النمو والمغذيات الكبرى.</p>
+                </div>
+                <div class="org-card">
+                    <div class="org-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3>IOM / NAS</h3>
+                    <p>المعايير المرجعية للمغذيات الصغرى (DRI).</p>
+                </div>
+                <div class="org-card">
+                    <div class="org-icon"><i class="fa-solid fa-utensils"></i></div>
+                    <h3>AND / ADA</h3>
+                    <p>قوائم التبادل الغذائي والتدخلات.</p>
+                </div>
+                <div class="org-card">
+                    <div class="org-icon"><i class="fa-solid fa-hospital-user"></i></div>
+                    <h3>ASPEN</h3>
+                    <p>بروتوكولات التغذية العلاجية (ICU/Enteral).</p>
+                </div>
+            </div>
+
+            <div class="evidence-chain-wrapper">
+                <h3>سلسلة الأدلة الذهبية (Golden Chain of Evidence)</h3>
+                <p class="chain-desc">تتبع المسار من "المرجع العلمي" إلى "التطبيق البرمجي" بدقة الميكرون.</p>
+
+                <div class="evidence-process">
+                    <div class="ev-step">
+                        <div class="ev-icon step-1"><i class="fa-solid fa-book-medical"></i></div>
+                        <h4>المصدر</h4>
+                        <p>Krause's Food & Care</p>
+                    </div>
+                    <div class="ev-arrow"><i class="fa-solid fa-arrow-right-long"></i></div>
+                    <div class="ev-step">
+                        <div class="ev-icon step-2"><i class="fa-solid fa-filter"></i></div>
+                        <h4>الاستخلاص</h4>
+                        <p>Logic Extraction</p>
+                    </div>
+                    <div class="ev-arrow"><i class="fa-solid fa-arrow-right-long"></i></div>
+                    <div class="ev-step">
+                        <div class="ev-icon step-3"><i class="fa-solid fa-code"></i></div>
+                        <h4>المحرك</h4>
+                        <p>Nutrient Rules Engine</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Global Taxonomy & Governance -->
+            <div class="compliance-grid">
+                <!-- Taxonomy Column -->
+                <div class="comp-col">
+                    <div class="col-head"><i class="fa-solid fa-language"></i> اللغات الطبية</div>
+                    <ul class="comp-list">
+                        <li><span class="tag loinc">LOINC</span> تكامل المختبرات العالمي</li>
+                        <li><span class="tag icd">ICD-11</span> تصنيف الأمراض الدولي</li>
+                        <li><span class="tag cpt">CPT</span> فوترة الإجراءات الطبية</li>
+                    </ul>
+                </div>
+
+                <!-- Governance Column -->
+                <div class="comp-col">
+                    <div class="col-head"><i class="fa-solid fa-gavel"></i> الحوكمة والأمن</div>
+                    <ul class="comp-list">
+                        <li><span class="tag hipaa">HIPAA</span> تشفير البيانات الطبية</li>
+                        <li><span class="tag gdpr">GDPR</span> الخصوصية وإخفاء الهوية</li>
+                        <li><span class="tag zatca">ZATCA</span> الفوترة الضريبية</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 6. Real-Time Audit Feed -->
+            <div class="audit-feed-section">
+                <div class="audit-header">
+                    <i class="fa-solid fa-satellite-dish"></i> سجل التدقيق السريري الحي (Live Audit)
+                </div>
+                <div class="audit-terminal">
+                    <div class="audit-line error">
+                        <span class="time">10:42:01</span>
+                        <span class="source">[PHARMACY_GUARD]</span>
+                        <span class="msg">تم منع (الجريب فروت) لوجود تداخل قاتل مع (Atorvastatin). المرونة: 0%.</span>
+                    </div>
+                    <div class="audit-line info">
+                        <span class="time">10:42:05</span>
+                        <span class="source">[REFEEDING_PROT]</span>
+                        <span class="msg">ضبط السعرات عند 15 كيلو كالوري/كجم (المرحلة 1) لتجنب متلازمة إعادة
+                            التغذية.</span>
+                    </div>
+                    <div class="audit-line success">
+                        <span class="time">10:42:12</span>
+                        <span class="source">[KIDNEY_LOGIC]</span>
+                        <span class="msg">تم ترحيل فائض البوتاسيوم (0.4 ملجم) إلى الوجبة التالية. الحالة: مستقر.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="science-footer">
+                <i class="fa-solid fa-microscope"></i>
+                <p>نحن لا نبني برمجيات.. نحن نبني موثوقية طبية قابلة للتوسع.</p>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- محرك السيادة المالية والتشغيلية: SOS - Sovereign Operations Suite -->
+        <!-- ============================================================ -->
+        <section id="sos-operations" class="sos-section">
+            <div class="sos-overlay"></div>
+
+            <!-- 1. Enterprise Cockpit Entrance -->
+            <div class="sos-header">
+                <div class="sos-badge">SOS ENGINE</div>
+                <h2>محرك الإدارة والسيادة المالية (Sovereign Operations Suite)</h2>
+                <p class="sos-lead">
+                    أكثر من مجرد إدارة.. إنه محرك تشغيل المنشآت الصحية. نظام ERP متكامل يربط القرار السريري بالتدفق
+                    المالي واللوجستي في منصة واحدة.
+                </p>
+                <!-- Role Switcher Viz -->
+                <div class="role-switcher">
+                    <button class="role-btn active" data-role="owner"><i class="fa-solid fa-user-tie"></i>
+                        المالك</button>
+                    <button class="role-btn" data-role="accountant"><i class="fa-solid fa-calculator"></i>
+                        المحاسب</button>
+                    <button class="role-btn" data-role="pharmacist"><i class="fa-solid fa-pills"></i> الصيدلي</button>
+                </div>
+            </div>
+
+            <!-- Dashboard Visualization (Abstract) -->
+            <div class="dashboard-viz">
+                <div class="dash-screen">
+                    <div class="dash-header">
+                        <span class="dash-dot red"></span><span class="dash-dot yellow"></span><span
+                            class="dash-dot green"></span>
+                        <span class="dash-title">Enterprise_Overview.exe</span>
+                    </div>
+                    <div class="dash-body">
+                        <div class="dash-widget w-large">
+                            <h4>نمو الإيرادات (Revenue Growth)</h4>
+                            <div class="chart-line"></div>
+                        </div>
+                        <div class="dash-widget w-small">
+                            <h4>حركة المخزون</h4>
+                            <div class="inv-counter">1,240,500 <span class="unit">Op/Mo</span></div>
+                        </div>
+                        <div class="dash-widget w-small">
+                            <h4>نشاط العيادات</h4>
+                            <div class="activity-bars">
+                                <div class="bar" style="height: 60%"></div>
+                                <div class="bar" style="height: 80%"></div>
+                                <div class="bar" style="height: 40%"></div>
+                                <div class="bar" style="height: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dash-glow"></div>
+            </div>
+
+            <!-- Layers Grid -->
+            <div class="sos-layers-grid">
+
+                <!-- Layer 1: Smart Clinic -->
+                <div class="sos-card layer-clinic">
+                    <div class="sc-icon"><i class="fa-solid fa-sitemap"></i></div>
+                    <h3>معمارية العيادة الذكية</h3>
+                    <ul class="sos-features">
+                        <li><strong>RBAC:</strong> إدارة الهوية والأدوار (مالك، أخصائي، طاقم).</li>
+                        <li><strong>Multi-Layer Scheduling:</strong> جدولة معقدة للفروع والطوارئ.</li>
+                        <li><strong>Exception Engine:</strong> محرك ذكي لإدارة الإجازات والضغط.</li>
+                    </ul>
+                </div>
+
+                <!-- Layer 2: Pharmacy & Inventory -->
+                <div class="sos-card layer-pharmacy">
+                    <div class="sc-icon"><i class="fa-solid fa-barcode"></i></div>
+                    <h3>نظام الصيدلية والمخزون</h3>
+                    <ul class="sos-features">
+                        <li><strong>Batch Tracking:</strong> تتبع تواريخ الانتهاء والتشغيلات.</li>
+                        <li><strong>Automated Movements:</strong> خصم تلقائي عند صرف الخطط.</li>
+                        <li><strong>Safety Check:</strong> ربط مسببات الحساسية بالمخزون.</li>
+                    </ul>
+                </div>
+
+                <!-- Layer 3: Financial Powerhouse -->
+                <div class="sos-card layer-finance">
+                    <div class="sc-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                    <h3>المحرك المالي والربط الضريبي</h3>
+                    <ul class="sos-features">
+                        <li><strong>Stripe Connect:</strong> نظام التاجر الفرعي والمدفوعات.</li>
+                        <li><strong>Unified Billing:</strong> فوترة موحدة (استشارة + منتجات).</li>
+                        <li><strong>ZATCA Ready:</strong> امتثال ضريبي كامل مع QR Code.</li>
+                    </ul>
+                </div>
+
+                <!-- Layer 4: Affiliate Growth -->
+                <div class="sos-card layer-growth">
+                    <div class="sc-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>نظام الشركاء والنمو الفيروسي</h3>
+                    <ul class="sos-features">
+                        <li><strong>Conversion Tracking:</strong> تتبع دقيق للإحالات.</li>
+                        <li><strong>Dynamic Commissions:</strong> عمولات مرنة ومخصصة.</li>
+                        <li><strong>Auto Payouts:</strong> توزيع أرباح آلي بضغطة زر.</li>
+                    </ul>
+                </div>
+
+                <!-- Layer 5: Dietitian XP -->
+                <div class="sos-card layer-xp">
+                    <div class="sc-icon"><i class="fa-solid fa-medal"></i></div>
+                    <h3>نقاط الخبرة والتطوير المهني</h3>
+                    <ul class="sos-features">
+                        <li><strong>XP Algorithm:</strong> نقاط مقابل جودة البيانات والنتائج.</li>
+                        <li><strong>Milestones:</strong> مستويات مهنية (خبير، استشاري).</li>
+                        <li><strong>Verification:</strong> ربط المستويات بالتراخيص الحكومية.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="sos-footer">
+                <i class="fa-solid fa-lock text-gold"></i>
+                <h3>الأمان والسيادة</h3>
+                <p>نحن نرفع الكفاءة التشغيلية بنسبة 70% ونقلل الفاقد المالي إلى الصفر.</p>
+            </div>
+        </section>
+
+
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- آفاق الطب التخصصي: SCF - Specialized Clinical Frontier -->
+        <!-- ============================================================ -->
+        <section id="scf-frontier" class="scf-section">
+            <div class="scf-bg-pattern"></div>
+
+            <!-- 1. Entrance: Beyond Nutrition -->
+            <div class="scf-header">
+                <div class="pulse-line"></div>
+                <h2>آفاق الطب التخصصي وتمكين المريض (SCF)</h2>
+                <p class="scf-lead">
+                    نحن لا نراقب السعرات.. نحن ندير الحياة. وحدات سريرية تخصصية مدمجة تحول المنصة إلى جهاز طبي رقمي ذكي.
+                </p>
+            </div>
+
+            <!-- 2. Diabetes Intelligence Unit (The Device) -->
+            <div class="clinical-unit-grid">
+                <div class="clinical-card diabetes-unit">
+                    <div class="unit-header">
+                        <i class="fa-solid fa-droplet unit-icon"></i>
+                        <h3>وحدة ذكاء السكري (Diabetes AI)</h3>
+                    </div>
+                    <div class="device-interface">
+                        <div class="glucose-graph">
+                            <!-- SVG Graph simulation -->
+                            <svg viewBox="0 0 100 40" class="graph-svg">
+                                <path d="M0,20 Q10,15 20,25 T40,20 T60,30 T80,15 T100,20" fill="none" stroke="#3b82f6"
+                                    stroke-width="2" />
+                                <rect x="0" y="10" width="100" height="20" fill="rgba(16, 185, 129, 0.1)" />
+                            </svg>
+                            <div class="graph-label">105 mg/dL <span class="status ok">In Range</span></div>
+                        </div>
+                        <div class="bolus-calc">
+                            <div class="calc-row"><span>IOB:</span> <strong>1.2U</strong></div>
+                            <div class="calc-row"><span>Carbs:</span> <strong>45g</strong></div>
+                            <div class="calc-result">Bolus: 3.5U</div>
+                        </div>
+                    </div>
+                    <p class="unit-desc">حساب جرعات الأنسولين (Bolus) والمزامنة مع توقيت الوجبات لمنع الهبوط.</p>
+                </div>
+
+                <!-- 3. Drug-Nutrient Collision Guard -->
+                <div class="clinical-card collision-unit">
+                    <div class="unit-header">
+                        <i class="fa-solid fa-shield-virus unit-icon error-color"></i>
+                        <h3>حصن الأمان التفاعلي (Collision Guard)</h3>
+                    </div>
+                    <div class="collision-demo">
+                        <div class="element pill"><i class="fa-solid fa-pills"></i> Warfarin</div>
+                        <div class="shield-wall"><i class="fa-solid fa-ban"></i></div>
+                        <div class="element food"><i class="fa-solid fa-carrot"></i> Vitamin K</div>
+                    </div>
+                    <p class="unit-desc">منع تداخلات (دواء-غذاء) القاتلة مع منطق الفصل الزمني الذكي.</p>
+                </div>
+
+                <!-- 4. Digital Twin -->
+                <div class="clinical-card twin-unit">
+                    <div class="unit-header">
+                        <i class="fa-solid fa-person-rays unit-icon"></i>
+                        <h3>التوأم الرقمي (Digital Health Twin)</h3>
+                    </div>
+                    <div class="avatar-viz">
+                        <div class="avatar-body">
+                            <i class="fa-solid fa-person"></i>
+                            <div class="vital-point heart" title="BPM: 72"></div>
+                            <div class="vital-point lungs" title="SpO2: 98%"></div>
+                        </div>
+                        <div class="symptom-tracker">
+                            <span>Symptom Log:</span> Nausea (2/10)
+                        </div>
+                    </div>
+                    <p class="unit-desc">تحويل الفحوصات والأعراض إلى نموذج حي يوجه الخطة العلاجية.</p>
+                </div>
+            </div>
+
+            <!-- 5. Legal & Community Grid -->
+            <div class="scf-sub-grid">
+                <!-- Legal Governance -->
+                <div class="scf-sub-card legal-card">
+                    <i class="fa-solid fa-file-signature sub-icon"></i>
+                    <h4>الحوكمة والنزاهة القانونية</h4>
+                    <p>توقيع إلكتروني مشفر، موافقات مستنيرة (Consents)، ومراسلات HIPAA آمنة لحماية الطبيب والمريض.</p>
+                </div>
+
+                <!-- Verified Community -->
+                <div class="scf-sub-card community-card">
+                    <i class="fa-solid fa-users-viewfinder sub-icon"></i>
+                    <h4>مجتمع الخبرة الموثقة</h4>
+                    <p>منصة تواصل مهنية، تقييمات حقيقية من مرضى فعليين، ومجموعات دعم تخصصية.</p>
+                </div>
+            </div>
+
+            <div class="scf-footer">
+                <div class="human-touch">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <p>"تكنولوجيا معقدة من أجل حياة بسيطة. نحن نمنح المريض القدرة على التحكم، والطبيب الثقة في القرار."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- المحرك المركزي: CCIE - غرفة العمليات (War Room) -->
+        <!-- ============================================================ -->
+        <section id="ccie-engine" class="ccie-section">
+
+            <!-- Intro Header -->
+            <div class="ccie-header">
+                <div class="neon-line"></div>
+                <h2>CCIE: محرك الاستدلال السريري المتشعب</h2>
+                <p class="ccie-subtitle">من "مخزن بيانات" إلى "عقل مدبر". رحلة القرار الطبي عبر 6 طبقات استراتيجية.</p>
+            </div>
+
+            <!-- Layer 1: Biological Hydration -->
+            <div class="ccie-layer layer-hydration">
+                <div class="layer-content">
+                    <span class="layer-num">01</span>
+                    <h3>محرك "الإحياء الحيوي" (Biological Hydration)</h3>
+                    <h4>تحويل البيانات الميتة إلى كائن نابض</h4>
+                    <p>نحن لا نخطئ في الجرعة؛ لأننا نعرف الوزن الحقيقي الذي تعجز الموازين التقليدية عن قياسه. النظام
+                        يقوم بخصم الوذمة، تعويض الأطراف المبتورة، ومعايرة الوزن الجاف.</p>
+                    <div class="layer-metrics">
+                        <div class="l-metric">
+                            <span class="lm-lbl">الوزن الخام</span>
+                            <span class="lm-val mute">90.0 kg</span>
+                        </div>
+                        <div class="l-arrow"><i class="fa-solid fa-arrow-left"></i></div>
+                        <div class="l-metric highlight">
+                            <span class="lm-lbl">الوزن الطبي الصافي</span>
+                            <span class="lm-val active">72.4 kg</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="layer-visual">
+                    <div class="bio-avatar">
+                        <i class="fa-solid fa-person"></i>
+                        <div class="scan-line"></div>
+                        <div class="bio-points">
+                            <div class="bp p1" title="Amputation Adjusted"></div>
+                            <div class="bp p2" title="Edema +2 Detected"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 2: Dynamic Logic Parser -->
+            <div class="ccie-layer layer-logic alt-side">
+                <div class="layer-content">
+                    <span class="layer-num">02</span>
+                    <h3>مترجم الشروط الديناميكي (Logic Parser)</h3>
+                    <h4>قراءة ما بين السطور</h4>
+                    <p>استدلال هجين يجمع بين سرعة JSONPath وذكاء PL/pgSQL. النظام يحقن "سياق اليوم" (مثلاً: يوم جراحة)
+                        ليفلتر آلاف القواعد ويبقي فقط على ما يهم حالتك الآن.</p>
+                </div>
+                <div class="layer-visual">
+                    <div class="code-split">
+                        <div class="code-col raw">
+                            <div class="code-header">RAW EXAMS</div>
+                            <div class="code-line">"warfarin": <span class="val">true</span></div>
+                            <div class="code-line">"inr_level": <span class="val">3.2</span></div>
+                            <div class="code-line">"vitamin_k": <span class="err">DETECTED</span></div>
+                        </div>
+                        <div class="code-arrow"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="code-col processed">
+                            <div class="code-header">ACTIVE RULESET</div>
+                            <div class="code-line active">>> RULE_402_WARFARIN</div>
+                            <div class="code-line">Action: <span class="success">RESTRICT K</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 3: Grand Arbitration Court -->
+            <div class="ccie-layer layer-arbitration">
+                <div class="layer-content">
+                    <span class="layer-num">03</span>
+                    <h3>المحكمة السريرية العليا (Arbitration)</h3>
+                    <h4>عندما تتعارض المراجع العلمية.. نحن القاضي</h4>
+                    <p>إدارة النوايا (Intent Management) بذكاء. كيف يفرق النظام بين "الرغبة" في بناء العضلات و"الضرورة"
+                        لحماية الكلى؟ نطبق الحل الوسط الآمن تلقائياً.</p>
+                    <ul class="priority-list">
+                        <li class="p-high"><i class="fa-solid fa-circle-exclamation"></i> قاعدة نجاة (Life-Saving)</li>
+                        <li class="p-med"><i class="fa-solid fa-shield-heart"></i> قاعدة وقائية (Preventive)</li>
+                        <li class="p-low"><i class="fa-solid fa-arrow-trend-up"></i> قاعدة تحسينية (Optimization)</li>
+                    </ul>
+                </div>
+                <div class="layer-visual">
+                    <div class="court-visual">
+                        <div class="legal-block b1">
+                            <span>Increase Fluid</span>
+                            <small>Kidney Ref</small>
+                        </div>
+                        <div class="vs-badge">VS</div>
+                        <div class="legal-block b2">
+                            <span>Restrict Fluid</span>
+                            <small>Heart Ref</small>
+                        </div>
+                        <div class="verdict-box">
+                            <i class="fa-solid fa-gavel"></i>
+                            <span>VERDICT: RESTRICT (Heart Priority)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 4: Sequential Reactor -->
+            <div class="ccie-layer layer-reactor alt-side">
+                <div class="layer-content">
+                    <span class="layer-num">04</span>
+                    <h3>مفاعل الحسابات المتسلسلة (The Reactor)</h3>
+                    <h4>خط تجميع الأهداف الغذائية</h4>
+                    <p>تمر البيانات عبر 4 مفاعلات أسطوانية: من حساب السعرات الدقيق، إلى موازنة الـ Macros، ثم الحقن
+                        الدقيق لـ 579 عنصراً صغيراً، وأخيراً هندسة السوائل.</p>
+                </div>
+                <div class="layer-visual">
+                    <div class="reactor-container">
+                        <div class="reactor-unit">
+                            <div class="r-bar" style="height: 40%;"></div>
+                            <span>Energy</span>
+                        </div>
+                        <div class="reactor-unit">
+                            <div class="r-bar" style="height: 60%;"></div>
+                            <span>Macros</span>
+                        </div>
+                        <div class="reactor-unit">
+                            <div class="r-bar" style="height: 85%;"></div>
+                            <span>Micros</span>
+                        </div>
+                        <div class="reactor-unit">
+                            <div class="r-bar" style="height: 30%;"></div>
+                            <span>Fluids</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 5: Elasticity Engine -->
+            <div class="ccie-layer layer-elasticity">
+                <div class="layer-content">
+                    <span class="layer-num">05</span>
+                    <h3>محرك "التوازن المرن" (Elasticity Engine)</h3>
+                    <h4>تحويل الطب إلى طعام (براءة اختراع)</h4>
+                    <p>نحن النظام الوحيد الذي يضمن تطابق "ما في الصحن" مع "الوصفة الطبية" بنسبة 99.9%. نقوم بترحيل أخطاء
+                        التقريب الرياضية إلى المجموعات الغذائية "المطاطية" لحماية الأهداف الصارمة.</p>
+                </div>
+                <div class="layer-visual">
+                    <div class="elastic-visual">
+                        <div class="el-box rigid">
+                            <i class="fa-solid fa-lock"></i>
+                            <span>البروتين (Locked)</span>
+                        </div>
+                        <div class="el-arrow"><i class="fa-solid fa-arrow-right-arrow-left"></i></div>
+                        <div class="el-box elastic">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                            <span>النشويات (Elastic)</span>
+                            <small>Rounding Buffer +/- 0.5</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 6: Temporal Distribution -->
+            <div class="ccie-layer layer-temporal alt-side">
+                <div class="layer-content">
+                    <span class="layer-num">06</span>
+                    <h3>الموزع اللوجستي الزمني (Temporal Layer)</h3>
+                    <h4>الذكاء في التوقيت</h4>
+                    <p>ليس فقط "ماذا تأكل"، بل "متى". النظام يمنع وضع الألياف العالية في السحور، ويضع الكربوهيدرات
+                        المعقدة قبل التمرين، بناءً على "ملف التفضيل اللوجستي".</p>
+                </div>
+                <div class="layer-visual">
+                    <div class="clock-visual">
+                        <div class="clock-face">
+                            <div class="c-hand"></div>
+                            <div class="c-marker m1">Meal 1</div>
+                            <div class="c-marker m2">Workout</div>
+                            <div class="c-marker m3">Meal 3</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Outro: Justification Log -->
+            <div class="ccie-outro">
+                <div class="terminal-window">
+                    <div class="term-header">
+                        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                        Decisions_Log.log
+                    </div>
+                    <div class="term-body">
+                        <div class="log-line"><span>[INFO]</span> Initializing CCIE Kernel v3.4...</div>
+                        <div class="log-line"><span>[WARN]</span> Conflict Detected: Rule #105 vs #402</div>
+                        <div class="log-line"><span>[SOLVE]</span> Applying Strategy: SAFETY_FIRST</div>
+                        <div class="log-line"><span>[DONE]</span> Protein set to 1.5g/kg (Renal Safety Limit)</div>
+                        <div class="log-line blink">_</div>
+                    </div>
+                </div>
+                <h3>نحن لا نقدم أرقاماً.. نحن نقدم قرارات طبية <span class="highlight">مبررة</span>.</h3>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- منجم البيانات والرؤى السريرية: CIB - Clinical Intelligence & Big Data Hub -->
+        <!-- ============================================================ -->
+        <section id="cib-hub" class="cib-section">
+            <div class="cib-particles" id="cib-particles"></div>
+            <div class="cib-overlay"></div>
+
+            <!-- Entrance: Data Horizon -->
+            <div class="cib-header">
+                <div class="data-badge">THE NEW OIL</div>
+                <h2>منجم البيانات والرؤى السريرية (CIB Hub)</h2>
+                <p class="cib-lead">
+                    نحن لا نخزن البيانات.. نحن نستنطقها. تحويل الملايين من السجلات السريرية المبعثرة إلى أضخم قاعدة
+                    بيانات معرفية للتغذية الطبية في العالم.
+                </p>
+                <!-- Massive Counter -->
+                <div class="mega-counter-box">
+                    <span class="mc-label">نقاط بيانات سريرية تمت معالجتها</span>
+                    <div class="mc-val count-up" data-target="850000000">+850,000,000</div>
+                    <div class="mc-bar"></div>
+                </div>
+            </div>
+
+            <div class="cib-grid">
+                <!-- Layer 1: Anonymization Shield & White Sovereignty -->
+                <div class="cib-card privacy-layer">
+                    <div class="cib-icon"><i class="fa-solid fa-file-contract"></i></div>
+                    <h3>السيادة البيضاء والامتثال المعياري</h3>
+
+                    <div class="white-data-visual">
+                        <div class="wd-lock"><i class="fa-solid fa-lock"></i></div>
+                        <div class="wd-stream">
+                            <span class="wd-bit dirty" title="PII Data">Raw_ID</span>
+                            <span class="wd-filter" title="Scrubbing Engine"><i class="fa-solid fa-filter"></i></span>
+                            <span class="wd-bit clean" title="Anonymized Token">0x8F2..</span>
+                        </div>
+                    </div>
+
+                    <div class="compliance-list">
+                        <div class="comp-item">
+                            <i class="fa-solid fa-scale-balanced"></i>
+                            <div class="comp-text">
+                                <strong>HIPAA §164.514(b)</strong>
+                                <small>Safe Harbor De-identification Protocol</small>
+                            </div>
+                        </div>
+                        <div class="comp-item">
+                            <i class="fa-solid fa-passport"></i>
+                            <div class="comp-text">
+                                <strong>GDPR Art. 32 & 89</strong>
+                                <small>Encryption & Pseudonymization</small>
+                            </div>
+                        </div>
+                        <div class="comp-item">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <div class="comp-text">
+                                <strong>NDMO / SDAIA</strong>
+                                <small>National Data Sovereignty Standards</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="layer-desc">معالجة "تبييض البيانات" (Data Whitening) بتقنيات <strong>Differential
+                            Privacy</strong> و <strong>K-Anonymity</strong> لضمان استحالة إعادة التعريف.</p>
+                </div>
+
+                <!-- Layer 2: Predictive Analytics (Enhanced) -->
+                <div class="cib-card predictive-layer">
+                    <div class="cib-icon"><i class="fa-solid fa-chart-radar"></i></div>
+                    <h3>محرك التحليلات التنبؤية</h3>
+                    <div class="pulse-chart-viz">
+                        <!-- Simulated Radar / Interference scanner -->
+                        <div class="radar-scan">
+                            <div class="radar-beam"></div>
+                        </div>
+                        <div class="pred-stats">
+                            <div class="ps-row">
+                                <span>Pattern #892</span>
+                                <span class="trend-up"><i class="fa-solid fa-arrow-trend-up"></i> 98%</span>
+                            </div>
+                            <div class="ps-row">
+                                <span>Risk Factor</span>
+                                <span class="trend-down"><i class="fa-solid fa-arrow-trend-down"></i> Low</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p>اكتشاف الأنماط الوبائية ورصد الارتباطات السريرية المعقدة آلياً قبل حدوثها.</p>
+                </div>
+
+                <!-- Layer 3: Research API (Enhanced) -->
+                <div class="cib-card research-layer">
+                    <div class="cib-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                    <h3>بوابة الأبحاث السريرية</h3>
+                    <div class="lab-console">
+                        <div class="code-header">
+                            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                            GET /api/v1/clinical-trials
+                        </div>
+                        <div class="console-body">
+                            <div><span class="kwd">query</span>: { "type": "T2D", "bmi": ">30" }</div>
+                            <div><span class="kwd">response</span>: <span class="val">14,205 Records Found</span></div>
+                            <div class="blink">_</div>
+                        </div>
+                    </div>
+                    <p>تمكين شركات الأدوية والجامعات من الوصول لبيانات ضخمة (RWE) لتسريع الاكتشافات.</p>
+                </div>
+
+                <!-- Layer 4: Global Insight (Enhanced) -->
+                <div class="cib-card global-layer">
+                    <div class="cib-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>لوحة الحقيقة الكلية</h3>
+                    <div class="mini-map-grid">
+                        <!-- CSS Grid Map -->
+                        <div class="map-cell"></div>
+                        <div class="map-cell active"></div>
+                        <div class="map-cell"></div>
+                        <div class="map-cell active"></div>
+                        <div class="map-cell alert"></div>
+                        <div class="map-cell active"></div>
+                        <div class="map-cell"></div>
+                        <div class="map-cell active"></div>
+                        <div class="map-cell"></div>
+                        <div class="map-label">Region: MENA (Vit-D Deficiency)</div>
+                    </div>
+                    <p>خرائط حرارية لحظية ترصد الحالة الصحية للأمم وتوجه السياسات الحكومية.</p>
+                </div>
+            </div>
+
+            <!-- Layer 5: Self Evolving -->
+            <div class="cib-evolution">
+                <div class="evo-loop">
+                    <i class="fa-solid fa-infinity"></i>
+                </div>
+                <h3>تعلم مستمر (Self-Evolving Engine)</h3>
+                <p>كل قصة نجاح لمريض تعود لتغذي "خوارزمية القيود"، مما يجعل النظام أذكى مع كل حالة.</p>
+            </div>
+
+            <div class="cib-footer">
+                <p class="final-impact">"القيمة الحقيقية لمنصتنا تكمن في قدرتها على تحويل التجربة الطبية الفردية إلى
+                    معرفة عالمية تنقذ الملايين."</p>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- السيادة التقنية: GITS - Global Infrastructure & Technical Sovereignty -->
+        <!-- ============================================================ -->
+        <section id="gits-infrastructure" class="gits-section">
+            <div class="blueprint-grid"></div>
+            <div class="code-stream-bg"></div>
+
+            <!-- Entrance: The Blueprint -->
+            <div class="gits-header">
+                <div class="eng-label">ENGINEERING PROTOCOL: ACTIVE</div>
+                <h2>السيادة التقنية والجاهزية العالمية (GITS)</h2>
+                <div class="server-map-viz">
+                    <i class="fa-solid fa-server server-icon s1"></i>
+                    <i class="fa-solid fa-server server-icon s2"></i>
+                    <i class="fa-solid fa-server server-icon s3"></i>
+                    <div class="latency-wave"></div>
+                    <span class="hud-stat">Latency: 12ms</span>
+                </div>
+                <p class="gits-lead">
+                    بنينا نظاماً يتحدى حدود الأداء. بنية تحتية سيادية مصممة للعمل بمعايير Enterprise، حيث تجتمع السرعة
+                    الخارقة مع الدقة الحسابية المطلقة.
+                </p>
+            </div>
+
+            <div class="gits-grid">
+                <!-- Layer 1: Bio-Mathematical Unit -->
+                <div class="gits-card math-layer">
+                    <div class="g-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <h3>محرك الوحدات البيو-رياضي</h3>
+                    <div class="math-mech-viz">
+                        <div class="mech-gear outer"></div>
+                        <div class="mech-gear inner"></div>
+                        <div class="unit-conv">
+                            <span>1 Cup</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <span class="res">236.58 mL</span>
+                        </div>
+                    </div>
+                    <p>دقة 24 خانة عشرية تمنع أخطاء التراكم، ومحرك قوالب يحول "وحدات المطبخ" إلى "وزن كيميائي صافي".</p>
+                </div>
+
+                <!-- Layer 2: Enterprise Performance -->
+                <div class="gits-card perf-layer">
+                    <div class="g-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h3>أداء الـ Enterprise الخارق</h3>
+                    <div class="speedometer-viz">
+                        <div class="dial">
+                            <div class="needle"></div>
+                        </div>
+                        <div class="speed-val">50k Rules/Sec</div>
+                    </div>
+                    <p>منطق داخل النواة (In-Database Logic) يلغي زمن الشبكة، لمعالجة آلاف القيود في أجزاء من الثانية.
+                    </p>
+                </div>
+
+                <!-- Layer 3: Global Localization -->
+                <div class="gits-card local-layer">
+                    <div class="g-icon"><i class="fa-solid fa-language"></i></div>
+                    <h3>الجاهزية اللغوية والثقافية</h3>
+                    <div class="globe-viz">
+                        <i class="fa-solid fa-earth-africa globe-icon"></i>
+                        <div class="lang-tag badge-ar">AR / SAR</div>
+                        <div class="lang-tag badge-en">EN / USD</div>
+                    </div>
+                    <p>فصل تام للنصوص عن المنطق. دعم فوري للغات، العملات، والمناطق الزمنية لكل عيادة.</p>
+                </div>
+
+                <!-- Layer 4: Interoperability -->
+                <div class="gits-card interop-layer">
+                    <div class="g-icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
+                    <h3>التوافق البيني العالمي</h3>
+                    <div class="connect-viz">
+                        <div class="main-plug"><i class="fa-solid fa-plug"></i></div>
+                        <div class="sockets">
+                            <span class="socket">HL7</span>
+                            <span class="socket">FHIR</span>
+                            <span class="socket">ZATCA</span>
+                        </div>
+                    </div>
+                    <p>تصميم API-First يعتمد معايير (LOINC, CPT, ICD-11) للربط السلس مع أنظمة المستشفيات والتأمين.</p>
+                </div>
+
+                <!-- Layer 5: Military-Grade Security -->
+                <div class="gits-card security-layer">
+                    <div class="g-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>الحصن الأمني السيادي</h3>
+                    <div class="radar-hud">
+                        <div class="radar-sweep"></div>
+                        <div class="threat-dot"></div>
+                    </div>
+                    <p>بنية Zero-Trust وتشفير (At Rest & In Transit) يضمن أماناً يعادل الأنظمة البنكية والدفاعية.</p>
+                </div>
+            </div>
+
+            <div class="gits-footer">
+                <div class="server-bg-img"></div>
+                <h3>بنية تحتية للأجيال القادمة</h3>
+                <p>"لم نبنِ نظاماً لليوم فحسب؛ GITS هو وعدنا بالموثوقية والاستدامة التقنية لـ 100 مليون مريض قادم."</p>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- الحوكمة السريرية: HCG - Human-Centric Clinical Governance -->
+        <!-- ============================================================ -->
+        <section id="hcg-governance" class="hcg-section">
+            <div class="marble-bg"></div>
+            <div class="doc-silhouettes"></div>
+
+            <!-- Entrance: Human-Validated AI -->
+            <div class="hcg-header">
+                <div class="academy-badge"><i class="fa-solid fa-graduation-cap"></i> THE ACADEMIC VALIDATION</div>
+                <h2>مجلس السيادة السريرية وحوكمة البيانات (HCG)</h2>
+                <div class="typing-container">
+                    <span class="typing-text">The Human-in-the-Loop Architecture...</span>
+                </div>
+                <p class="hcg-lead">
+                    الآلة تنفذ، لكن النخبة هي من تضع المنهج. حصيلة عقول طبية فذة تضمن نزاهة كل معلومة بنسبة 100%.
+                </p>
+            </div>
+
+            <!-- Layer 1: The Academic Hierarchy -->
+            <div class="hcg-pyramid-container">
+                <div class="pyramid-level p-top">
+                    <span class="p-title">PhD Research Board</span>
+                    <span class="p-desc">مجلس استشاري يضمن التوافق مع أحدث دوريات Nature & PubMed.</span>
+                </div>
+                <div class="pyramid-level p-mid">
+                    <span class="p-title">Master's Specialist Corps</span>
+                    <span class="p-desc">نخبة التغذية العلاجية والصيدلة لبناء الـ DFI.</span>
+                </div>
+                <div class="pyramid-level p-base">
+                    <span class="p-title">Bachelor's Review Team</span>
+                    <span class="p-desc">مئات الخبراء لضمان واقعية الممارسة اليومية.</span>
+                </div>
+                <div class="pyramid-stats">
+                    <i class="fa-solid fa-check-double"></i> تمت مراجعة 50,000 قاعدة يدوياً
+                </div>
+            </div>
+
+            <div class="hcg-grid">
+                <!-- Layer 2: Data Vetting Protocol -->
+                <div class="hcg-card vet-layer">
+                    <div class="h-icon"><i class="fa-solid fa-filter-circle-check"></i></div>
+                    <h3>بروتوكول "تطهير البيانات"</h3>
+                    <div class="cycle-viz">
+                        <div class="c-step s1" title="Extraction">1</div>
+                        <div class="c-arrow">→</div>
+                        <div class="c-step s2" title="Peer Review">2</div>
+                        <div class="c-arrow">→</div>
+                        <div class="c-step s3" title="Stress Test">3</div>
+                        <div class="c-arrow">→</div>
+                        <div class="c-step s4" title="Clinical Sign-off">4</div>
+                    </div>
+                    <p>دورة تدقيق رباعية: لا تمر قاعدة للنظام الحي إلا بختم "الاعتماد السريري" النهائي.</p>
+                </div>
+
+                <!-- Layer 3: Integrity Commitment -->
+                <div class="hcg-card integrity-layer">
+                    <div class="h-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>الالتزام بجودة المحتوى</h3>
+                    <div class="control-room-viz">
+                        <div class="cr-screen">
+                            <span class="cr-alert">NEW AHA GUIDELINE DETECTED</span>
+                            <span class="cr-status">Updating Protocols...</span>
+                        </div>
+                    </div>
+                    <p>نظام يتنفس مع العلم؛ تحديث القواعد خلال 24 ساعة من صدور التوصيات العالمية.</p>
+                </div>
+
+                <!-- Layer 4: Accountability -->
+                <div class="hcg-card account-layer">
+                    <div class="h-icon"><i class="fa-solid fa-file-signature"></i></div>
+                    <h3>المساءلة والشفافية الطبية</h3>
+                    <div class="audit-trail-viz">
+                        <div class="at-row">
+                            <span class="at-id">Rule #940</span>
+                            <span class="at-user"><i class="fa-solid fa-user-doctor"></i> Dr. Sarah (PhD)</span>
+                        </div>
+                        <div class="at-cert"><i class="fa-solid fa-certificate"></i> Verified</div>
+                    </div>
+                    <p>نحن نتحمل مسؤولية كل مليجرام نقترحه. كل قرار له "أب بشري" ومرجع موثق.</p>
+                </div>
+            </div>
+
+            <div class="hcg-footer">
+                <div class="microscope-bg"></div>
+                <h3>Where Science Meets Silicon.</h3>
+                <p>"لم نبنِ نظاماً ليعوض البشر، بل لمنح خبرات آلاف السنين لكل أخصائي بضغطة زر. هذه هي ضمانة الموثوقية."
+                </p>
+                <div class="trusted-badges">
+                    <span class="t-badge"><i class="fa-solid fa-star"></i> Clinical Grade</span>
+                    <span class="t-badge"><i class="fa-solid fa-check"></i> Peer Reviewed</span>
+                    <span class="t-badge"><i class="fa-solid fa-shield"></i> Liability Covered</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. محرك الحلول (Unified Logic Pipeline) -->
+        <section id="pipeline" class="pipeline-section">
+            <div class="pipeline-visual">
+                <!-- Data Flow Animation Elements via CSS -->
+                <div class="flow-line"></div>
+                <div class="data-packet p1"></div>
+                <div class="data-packet p2"></div>
+                <div class="data-packet p3"></div>
+            </div>
+
+            <div class="pipeline-content">
+                <h2>بوتقة الانصهار المنطقي</h2>
+                <div class="pipeline-step">
+                    <span class="step-num">01</span>
+                    <h4>المصدر (Connectivity)</h4>
+                    <p>سحب نتائج المختبر، الأدوية، والقياسات الحيوية في آن واحد.</p>
+                </div>
+                <div class="pipeline-step">
+                    <span class="step-num">02</span>
+                    <h4>المعالجة (The Processor)</h4>
+                    <p>تمر البيانات عبر "العقل الرقمي" حيث تطبق 50,000 قاعدة سلامة.</p>
+                </div>
+                <div class="pipeline-step">
+                    <span class="step-num">03</span>
+                    <h4>المخرج (Output)</h4>
+                    <p>خطة حياة كاملة: وجبات، جرعات دواء، وفاتورة مالية مدققة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. الحتمية مقابل الذكاء الاصطناعي (Split Screen) -->
+        <!-- ============================================================ -->
+        <!-- الميثاق السيادي: SLC - The Sovereign Legacy & Strategic Call -->
+        <!-- ============================================================ -->
+        <section id="slc-legacy" class="slc-section">
+            <div class="pearl-dust"></div>
+            <div class="zenith-light"></div>
+
+            <!-- Entrance: The Zenith -->
+            <div class="slc-header">
+                <div class="zenith-core">
+                    <div class="z-core-inner"></div>
+                    <div class="z-halo"></div>
+                </div>
+                <h2>"نحن لا نتوقع المستقبل.. نحن نقوم ببرمجته."</h2>
+                <div class="slc-sub">
+                    لقد أعدنا تعريف العلاقة بين التكنولوجيا والبيولوجيا البشرية.
+                </div>
+                <div class="final-result-ui">
+                    <span class="res-status">Status: Optimal Health</span>
+                    <i class="fa-solid fa-check-circle"></i>
+                </div>
+            </div>
+
+            <!-- Layer 1: The Power Matrix -->
+            <div class="power-matrix-grid">
+                <div class="pm-card">
+                    <i class="fa-solid fa-brain pm-icon"></i>
+                    <h4>الذكاء</h4>
+                    <p>50,000+ قاعدة منطقية في &lt;1 ثانية.</p>
+                </div>
+                <div class="pm-card">
+                    <i class="fa-solid fa-lock pm-icon"></i>
+                    <h4>الأمان</h4>
+                    <p>8 براءات اختراع لحماية المنطق.</p>
+                </div>
+                <div class="pm-card">
+                    <i class="fa-solid fa-layer-group pm-icon"></i>
+                    <h4>الشمولية</h4>
+                    <p>15 قطاعاً من المختبر للصيدلية.</p>
+                </div>
+                <div class="pm-card">
+                    <i class="fa-solid fa-crosshairs pm-icon"></i>
+                    <h4>الدقة</h4>
+                    <p>99.9% دقة تتجاوز العقل البشري.</p>
+                </div>
+            </div>
+
+            <!-- Layer 2: The Billion-Dollar Opportunity -->
+            <div class="slc-row invest-row">
+                <div class="slc-text-col">
+                    <h3>The Billion-Dollar Opportunity</h3>
+                    <ul class="invest-list">
+                        <li><i class="fa-solid fa-arrow-trend-up"></i> <strong>سوق التغذية الدقيقة:</strong> نمو 15%
+                            سنوياً ليتجاوز 20 مليار دولار.</li>
+                        <li><i class="fa-solid fa-shield-virus"></i> <strong>تقليل المخاطر:</strong> خفض أخطاء التأمين
+                            بنسبة 90% عبر الأتمتة.</li>
+                        <li><i class="fa-solid fa-globe"></i> <strong>النمو العابر للحدود:</strong> جاهزية فورية لأسواق
+                            الشرق الأوسط وأوروبا.</li>
+                    </ul>
+                </div>
+                <div class="slc-viz-col highlight-chart">
+                    <!-- CSS 3D Chart Placeholder -->
+                    <div class="bar-chart-3d">
+                        <div class="bar b1" data-val="2023"></div>
+                        <div class="bar b2" data-val="2024"></div>
+                        <div class="bar b3" data-val="2026"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 3: The Sovereign Roadmap -->
+            <div class="roadmap-container">
+                <h3>خارطة طريق السيادة</h3>
+                <div class="timeline-track">
+                    <div class="t-point active">
+                        <div class="t-dot"></div>
+                        <span class="t-label">Phase 1: Smart Clinics & SaaS</span>
+                    </div>
+                    <div class="t-point future">
+                        <div class="t-dot"></div>
+                        <span class="t-label">Phase 2: National EHR Integration</span>
+                    </div>
+                    <div class="t-point future">
+                        <div class="t-dot"></div>
+                        <span class="t-label">Phase 3: Global Pharma R&D DB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 4: Digital Authority (Popup Logic) -->
+            <div class="auth-box">
+                <div class="auth-header">
+                    <i class="fa-solid fa-robot"></i> Expert System Report
+                </div>
+                <p>"في عالم يخشى أخطاء الذكاء الاصطناعي، نحن نقدم النظام الوحيد الذي يفسر 'لماذا'. كل سعر حراري هو قرار
+                    طبي مبرر قانونياً."</p>
+            </div>
+
+            <!-- Layer 5: Grand Call to Action -->
+            <div class="grand-cta-box">
+                <p class="cta-pre">للمستثمرين الاستراتيجيين والمؤسسات الصحية الطموحة</p>
+                <button class="gold-cta-btn">
+                    <span class="btn-shine"></span>
+                    انضم إلى ثورة الطب الدقيق
+                </button>
+                <p class="cta-sub">الباب مفتوح الآن لامتلاك حصة في عقل المستقبل.</p>
+            </div>
+
+            <!-- Legacy Footer (Inside Section) -->
+            <div class="legacy-footer">
+                <div class="founder-sig">
+                    <span>The Founders</span>
+                    <div class="sig-line"></div>
+                </div>
+                <p>"لقد انتهى عصر التخمين. بدأ عصر الحتمية السريرية."</p>
+                <div class="copyright">
+                    &copy; 2026 NutriSystem. All Sovereign Rights Reserved.
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Partnership Modal -->
+    <div id="partnership-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h3>طلب شراكة استراتيجية</h3>
+            <p>للمؤسسات والمستثمرين الطموحين فقط. اترك بياناتك وسيتواصل معك أحد مؤسسي المنصة.</p>
+            <form class="modal-form">
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="email" placeholder="البريد الإلكتروني المهني" required>
+                <input type="text" placeholder="المؤسسة / جهة الاستثمار" required>
+                <textarea placeholder="رسالة موجزة حول اهتمامكم..." rows="3"></textarea>
+                <button type="submit" class="submit-modal-btn">إرسال الطلب السيادي</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sovereign Anchor (Footer) -->
+    <footer class="sovereign-footer">
+        <!-- 1. Live Metrics Ticker -->
+        <div class="metrics-ticker">
+            <div class="ticker-content">
+                <span>[القيود النشطة: 54,231]</span>
+                <span>[تداخلات الأدوية الموثقة: 12,800]</span>
+                <span>[المعدل الطبيعي للمختبرات: 1,200+]</span>
+                <span>[تحديثات المراجع: قبل 4 ساعات]</span>
+                <span>[العقد النشطة GITS: 42]</span>
+                <span>[التحقق البشري: 100%]</span>
+            </div>
+        </div>
+
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Column 1: Legacy -->
+                <div class="footer-col">
+                    <div class="footer-logo">NutriSystem</div>
+                    <p class="footer-desc">محرك الاستدلال السريري الرائد عالمياً لرقمنة مستقبل الرعاية الصحية وتحقيق
+                        الحتمية الطبية.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Tech -->
+                <div class="footer-col">
+                    <h4>التقنيات المحمية</h4>
+                    <ul class="footer-links">
+                        <li><a href="#ip-vault">سجل براءات الاختراع</a></li>
+                        <li><a href="#ccie-engine">محرك القيود CCIE</a></li>
+                        <li><a href="#">توثيق الـ API</a></li>
+                        <li><a href="#">بنية GITS السحابية</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Community -->
+                <div class="footer-col">
+                    <h4>المجتمع السريري</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hcg-governance">مجلس الحوكمة</a></li>
+                        <li><a href="#">انضمام الأخصائيين</a></li>
+                        <li><a href="#">نظام XP للأبحاث</a></li>
+                        <li><a href="#">مدونة الابتكار</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Trust -->
+                <div class="footer-col">
+                    <h4>مركز الامتثال</h4>
+                    <div class="compliance-badges">
+                        <div class="badge-item" data-badge="hipaa">
+                            <i class="fa-solid fa-shield-medical"></i>
+                            <span>HIPAA Compliant</span>
+                        </div>
+                        <div class="badge-item" data-badge="gdpr">
+                            <i class="fa-solid fa-lock"></i>
+                            <span>GDPR Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 5: Developer -->
+                <div class="footer-col developer-col">
+                    <h4>هندسة وتطوير التطبيق</h4>
+                    <div class="dev-info">
+                        <strong>فراس عزالدين سويد</strong>
+                        <div class="dev-links">
+                            <a href="https://www.linkedin.com/in/feras-swed-722383205/" target="_blank"
+                                title="LinkedIn">
+                                <i class="fa-brands fa-linkedin"></i> LinkedIn
+                            </a>
+                            <a href="https://wa.me/967737972946" target="_blank" title="WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright Strip -->
+        <div class="footer-strip">
+            <div class="strip-container">
+                <p>&copy; 2026 NutriSystem. جميع الحقوق محفوظة.</p>
+                <p class="strip-center">كل التوصيات الطبية تخضع لرقابة بشرية من مجلس الحوكمة.</p>
+                <p>نظام مرخص عالمياً - مدعوم بـ CCIE v2.0</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta" id="floatingCTA">
+        <button class="cta-pulse-btn" id="floatingDemoBtn">
+            <i class="fa-solid fa-calendar-check"></i>
+            Schedule a Demo
+        </button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
+
+</html>
